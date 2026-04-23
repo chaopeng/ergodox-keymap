@@ -1,0 +1,4 @@
+#define USB_SUSPEND_WAKEUP_DELAY 0
+#define SERIAL_NUMBER "GZqla/x93qVY"
+#define LAYER_STATE_8BIT
+
